@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.env
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+omega_env/
+pythonenv*
+
+# Database
+*.db
+*.sqlite3
+*.db-journal
+sovereign_data.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+/tmp/
+*.tmp
+
+# Backups
+*.backup
+*.bak
+*~
